@@ -52,6 +52,13 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				business: {
+					navy: 'hsl(var(--business-navy))',
+					blue: 'hsl(var(--business-blue))',
+					'light-blue': 'hsl(var(--business-light-blue))',
+					gray: 'hsl(var(--business-gray))',
+					'dark-gray': 'hsl(var(--business-dark-gray))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
